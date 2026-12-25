@@ -12,12 +12,12 @@ It is built with React Native and Expo.
 
 ## Screenshots
 
-| Home | Ocean | Tracing |
-| :---: | :---: | :---: |
-| <img src="screenshots/home.png" width="240" alt="Home screen lesson path"> | <img src="screenshots/ocean.png" width="240" alt="Ocean screen with animals"> | <img src="screenshots/tracing.png" width="240" alt="Tracing a letter"> |
-| Lesson path for Unit 1, Introduction to the Alphabet and Pronunciation. | The ocean at Tier 1: 820 cups earned, 109 creatures, Tier 2 locked. | Tracing the letter ሐ, scored 100% inside the lines and 96% of the letter traced. |
+| Home | Speaking | Ocean | Tracing |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/home.png" width="200" alt="Home screen lesson path"> | <img src="screenshots/speaking.png" width="200" alt="Speaking lesson"> | <img src="screenshots/ocean.png" width="200" alt="Ocean screen with animals"> | <img src="screenshots/tracing.png" width="200" alt="Tracing a letter"> |
+| Lesson path for Unit 1, Introduction to the Alphabet and Pronunciation. | Speaking lesson: the Amharic line plays aloud, then the learner taps the mic to say it. | The ocean at Tier 1: 820 cups earned, 109 creatures, Tier 2 locked. | Tracing the letter ሐ, scored 100% inside the lines and 96% of the letter traced. |
 
-Screenshots are from an Android emulator (Pixel 9 Pro) running a release build.
+The home, ocean and tracing screenshots are from an Android emulator (Pixel 9 Pro) running a release build. The speaking screenshot is from an Android phone.
 
 ## Demo video
 
