@@ -3,7 +3,7 @@
 Kubaya is a beginner Amharic learning app, live on Google Play.
 It is built with React Native and Expo.
 
-- Website: https://kubaya.app
+- Website: https://kubayalearning.com
 - Google Play: https://play.google.com/store/apps/details?id=com.japhethhirpa.kubayaapp
 
 > **Note:** this repository is a small selection of files from a private app.
