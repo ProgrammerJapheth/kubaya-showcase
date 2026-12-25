@@ -54,7 +54,7 @@ Demo video: included in my SlideRoom portfolio.
   including the ocean animation. From June 2026 I used Claude Code for new
   features, bug fixes, security review, and the speech and tracing code.
   I designed the app, tested it, checked AI changes and decided what went live.
-- **Animal pictures:** made with Canva (not included in this repository).
+- **Animal pictures:** ready-made images from Canva (not included in this repository).
 - **Main libraries:** React Native, Expo (expo-audio, expo-asset, expo-linear-gradient,
   @expo/vector-icons), @shopify/react-native-skia, react-native-reanimated,
   react-native-svg, react-native-waves, @shopify/flash-list, React Navigation,
